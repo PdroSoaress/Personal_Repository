@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "SmartKeys IFPI",
+    "slug": "smartkeys-ifpi",
+    "version": "1.0.0",
+    "orientation": "default",
+    "android": { "package": "br.edu.ifpi.smartkeys", "permissions": ["CAMERA"] },
+    "plugins": [
+      "expo-sqlite",
+      ["expo-camera", { "cameraPermission": "O SmartKeys usa a câmera para ler o QR Code das chaves." }]
+    ]
+  }
+}

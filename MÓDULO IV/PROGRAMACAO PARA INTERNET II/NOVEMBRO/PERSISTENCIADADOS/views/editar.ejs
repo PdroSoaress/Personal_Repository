@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title><%= titulo %></title>
+ <link rel="stylesheet" href="/css/estilo.css">
+</head>
+<body>
+<main class="container">
+ <h1><%= titulo %></h1>
+ <% if (erro) { %>
+ <p class="erro"><%= erro %></p>
+ <% } %>
+<form action="/livros/<%= livro.id %>/editar" method="POST">
+ <label for="titulo">Título</label>
+ <input id="titulo" name="titulo" type="text" value="<%= livro.titulo %>" required>
+ <label for="autor">Autor</label>
+ <input id="autor" name="autor" type="text" value="<%= livro.autor %>" required>
+ <button type="submit">Salvar alterações</button>
+ </form>
+ <a href="/livros">Cancelar e voltar</a>
+</main>
+</body>
+</html>

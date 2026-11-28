@@ -1,0 +1,20 @@
+body {
+ margin: 0;
+ background: #eef3f8;
+ color: #24354a;
+ font-family: Arial, sans-serif;
+}
+.container {
+ max-width: 700px;
+ margin: 55px auto;
+ padding: 28px;
+ background: white;
+ border-radius: 10px;
+}
+h1 { color: #173b68; }
+a { display: inline-block; margin: 14px 14px 0 0; color: #173b68; }
+label { display: block; margin-top: 14px; }
+input { display: block; width: 100%; box-sizing: border-box; padding: 10px; }
+button { margin-top: 18px; padding: 10px 18px; background: #173b68; color: white; border: 0; }
+.erro { color: #a52323; font-weight: bold; }
+li { margin-bottom: 10px; }

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+ <meta charset="UTF-8">
+ <title><%= titulo %></title>
+ <link rel="stylesheet" href="/css/estilo.css">
+</head>
+<body>
+ <main class="container">
+ <h1><%= titulo %></h1>
+ <form action="/cadastro" method="POST">
+ <label for="nome">Nome</label>
+ <input id="nome" name="nome" required>
+ <label for="curso">Curso</label>
+ <input id="curso" name="curso" required>
+ <button type="submit">Enviar</button>
+ </form>
+ <a href="/">Voltar</a>
+ </main>
+</body>
+</html>

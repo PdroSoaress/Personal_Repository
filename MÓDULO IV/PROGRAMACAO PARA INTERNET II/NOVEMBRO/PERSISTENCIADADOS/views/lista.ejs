@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title><%= titulo %></title>
+ <link rel="stylesheet" href="/css/estilo.css">
+</head>
+<body>
+ <main class="container">
+ <h1><%= titulo %></h1>
+ <% if (livros.length === 0) { %>
+ <p>Nenhum livro cadastrado.</p>
+ <% } else { %>
+ <ul>
+
+<% livros.forEach((livro) => { %>
+ <li>
+ <strong><%= livro.titulo %></strong> — <%= livro.autor %>
+ <a href="/livros/<%= livro.id %>/editar">Editar</a>
+ <form action="/livros/<%= livro.id %>/excluir"
+ method="POST" class="form-excluir"
+ onsubmit="return confirm('Excluir este livro?');">
+ <button type="submit">Excluir</button>
+ </form>
+</li>
+
+ <% }); %>
+ </ul>
+ <% } %>
+ <a href="/livros/novo">Cadastrar outro livro</a>
+ <a href="/">Voltar ao início</a>
+ </main>
+</body>
+</html>
